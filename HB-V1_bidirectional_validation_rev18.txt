@@ -1,0 +1,9 @@
+PASS rigid analytic omega squared max abs error=1.821e-14
+PASS rigid_reference: FULL_TURN; energy=3.795e-15; force residual=0.000e+00; refinement=1.288e-15
+PASS fixed_lossless: FULL_TURN; energy=1.550e-13; force residual=2.706e-15; refinement=7.919e-08
+PASS fixed_damped: FULL_TURN; energy=2.225e-13; force residual=3.023e-15; refinement=5.527e-10
+PASS pinned_damped: TURN_BACK; energy=2.574e-13; force residual=3.254e-15; refinement=3.107e-09
+HB-V1_dynamic_benchmark_rev17.py SHA256 7444040720c93c286391b14687e16f610dbe4c3dba01cd422b78bc79d3c687ac
+HB-V1_frame_benchmark_rev16.py SHA256 5dcdffdc4b59975741979d822ba87cb522bfd929f72d16ca694b68f4e375a075
+HB-V1_beam_audit_rev09.py SHA256 24d6f1d93be6f9eba77ca1cf6742ab9502de37faac308368e6a18922fe415a8a
+Physical apparatus validation, actual human 70 kg/175 cm, individual clamp/soil behavior and construction: NOT ESTABLISHED.

@@ -1,0 +1,13 @@
+axial: numerical=0.0392156862745 analytical=0.0392156862745 relative_error=0.000e+00
+bend_y: numerical=0.0392156862745 analytical=0.0392156862745 relative_error=0.000e+00
+bend_z: numerical=0.0313725490196 analytical=0.0313725490196 relative_error=0.000e+00
+torsion: numerical=0.047619047619 analytical=0.047619047619 relative_error=0.000e+00
+rotated_compliance: numerical=0.0392156862745 analytical=0.0392156862745 relative_error=5.308e-16
+simple_support_midspan: numerical=0.00245098039216 analytical=0.00245098039216 relative_error=0.000e+00
+PASS: symmetry, rank, semidefiniteness, 6 analytic checks. Actual high bar NOT VERIFIED.
+PASS: 5 invalid-axis cases rejected
+PASS: mesh=1, compliance_error=5.308e-16, force_balance=5.796e-16, moment_balance=1.144e-15
+PASS: mesh=2, compliance_error=1.946e-15, force_balance=8.742e-16, moment_balance=4.394e-15
+PASS: mesh=4, compliance_error=2.831e-15, force_balance=3.062e-14, moment_balance=5.072e-14
+PASS: mesh=8, compliance_error=1.306e-13, force_balance=2.850e-13, moment_balance=4.443e-13
+Actual apparatus: NOT RUN / NOT VERIFIED

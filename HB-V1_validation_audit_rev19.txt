@@ -1,0 +1,8 @@
+PASS rev10: 18005 samples; force norm, time order, full turn; SHA256 7930a47008cccee9bfcc34f84263c7be0b15ca82fdc319263f6ecc1f86df4208
+PASS rev12: 10005 samples; force norm, time order, full turn; SHA256 baaeb6a7c4e60488bd0a410b2edf20abba5986acfc10d93a96a4b7cfa7c299f5
+PASS rev12 peak force matches summary for all 5 cases
+PASS rev18 4004 samples; peak norms match summary; dimensionless, excluded from physical comparison
+PASS dependency hash HB-V1_dynamic_benchmark_rev17.py
+PASS dependency hash HB-V1_frame_benchmark_rev16.py
+PASS dependency hash HB-V1_beam_audit_rev09.py
+NOT RUN: original solver rerun, physical apparatus tests, raw experimental waveform comparison, independent validation

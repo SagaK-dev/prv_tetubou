@@ -1,0 +1,21 @@
+input sha256 baaeb6a7c4e60488bd0a410b2edf20abba5986acfc10d93a96a4b7cfa7c299f5
+PASS 5 cases, 10005 records, 20 peak checks, 15 mirror checks; 75 component ranges
+symmetric hand x 0.0 0.0 0.0
+symmetric hand y -2066.6 2056.27 4122.87
+symmetric hand z -3023.19 315.51 3338.7
+symmetric ground_left x 0.0 0.0 0.0
+symmetric ground_left y -1090.29 1086.61 2176.9
+symmetric ground_left z -1733.07 -8.6 1724.47
+symmetric ground_right x 0.0 0.0 0.0
+symmetric ground_right y -1090.29 1086.61 2176.9
+symmetric ground_right z -1733.07 -8.6 1724.47
+spatial hand x -67.42 81.59 149.01
+spatial hand y -1959.64 1815.26 3774.91
+spatial hand z -3274.27 254.8 3529.07
+spatial ground_left x -63.42 78.52 141.93
+spatial ground_left y -1433.43 1336.6 2770.03
+spatial ground_left z -2644.5 -4.6 2639.91
+spatial ground_right x -29.19 29.23 58.42
+spatial ground_right y -602.36 562.19 1164.55
+spatial ground_right z -1209.29 -98.91 1110.37
+NOT ESTABLISHED: member stress, buckling capacity, fatigue life, clamp slip, individual foot uplift, corrosion rate
