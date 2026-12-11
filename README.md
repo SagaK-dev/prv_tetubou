@@ -46,3 +46,25 @@ python tools/extract_project_chat.py verify --source export.zip --id CONVERSATIO
 ```
 
 原文全体の保存および全成果物のリモート反映は INCOMPLETE。設計承認は HOLD。
+
+## Rev.0.24 — 全148件の固定台帳・検証ツール
+
+監査対象コミット: `f0db37ee8c510e6ab3db0b7513f0a9d4b2064f54`。
+
+- 追加登録: `HB-V1_force_ranges_rev13.csv`。元の75データ行、8,881 bytes、Git blob SHA-1 `84dd4a5d68cb4bd86c574e54b2d59e9fc75bc27b` と一致。
+- 既知の成果物148件（主要68、補助79、PDF別版1）の全パスと期待ハッシュ: [IMPORT_EXPECTED_BLOBS_REV24.txt](IMPORT_EXPECTED_BLOBS_REV24.txt)。ローカル転送パッケージの台帳から作成し、Git blob SHA-1 `ec687595e2255e970b2d17c67013c03b2d91901c` の一致を確認。
+- GitHubから41件を再取得して全件ハッシュ一致。未反映107件（主要27、補助79、PDF別版1）。台帳や監査ツールなどの管理用ファイルはこの148件に含めない。
+- [検証プログラム](tools/verify_repository.py) はコミット内の固定台帳、全パス、Git blobハッシュと実バイトを検査。ローカル模擬Gitリポジトリで全148件一致、欠落1件＋改変1件の検出、台帳改変の拒否を試験済み。
+- 作業環境からGitHubへの直接Git接続はDNS解決失敗。実リモートへの残りのバイナリ・大容量データの転送は未実施。
+- チャット原文エクスポートは未取得。過去の同名添付の全版は未確認。
+
+全成果物を転送した後、以下で確認する。
+
+```bash
+git fetch origin main
+python tools/verify_repository.py --ref origin/main
+```
+
+148/148 ARTIFACTS_PASS は既知の成果物の一致のみを示す。チャット原文・未取得の旧版の完全性や設計承認を意味しない。
+
+状態: ARTIFACT_IMPORT_INCOMPLETE / CHAT_HISTORY_PARTIAL / DESIGN_RELEASE_HOLD。
