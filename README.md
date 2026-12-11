@@ -32,3 +32,17 @@ Rev.0.1–0.21 の設計検討・数値解析・品質管理資料のアーカ�
 転送用パッケージをローカルで生成し、模擬Gitリモートで148/148バイト一致、再実行時の差分なし、既存異版の衝突時の中止、README保持を確認。実GitHubへの一括pushは未実施。
 
 状態: ARTIFACT_IMPORT_INCOMPLETE / CHAT_HISTORY_PARTIAL / DESIGN_RELEASE_HOLD。
+
+## Rev.0.24 — チャット原文取得・検証の準備
+
+監査対象: `703deb564d068c7e1176d276a02bc7234c0514ef`。主要成果物41/68件（Python12、TXT9、CSV20）。追加のRev.0.13荷重CSVは期待blob SHA-1と一致。旧台帳147件＋別版PDF1件を対象にすると41/148件、未反映107件。新規管理・監査ツールはこの基準件数に含めない。
+
+[tools/extract_project_chat.py](tools/extract_project_chat.py) は公式エクスポートから明示した会話IDのオブジェクトを抽出し、全mappingノード・分岐・メッセージを保持した正規化JSONとSHA-256台帳をローカル出力する。模擬データによる抽出、分岐保持、無関係会話の除外、照合、上書き拒否、改変検知、存在しないIDの拒否を確認済み。実際の公式エクスポート未取得。分割エクスポート非対応、添付原本未検証。抽出ツールはアップロードを行わない。公開前に個人情報等の確認が必要。
+
+```text
+python tools/extract_project_chat.py list --source export.zip --title-contains 高鉄棒
+python tools/extract_project_chat.py extract --source export.zip --id CONVERSATION_ID --out ../hbv1-private-chat
+python tools/extract_project_chat.py verify --source export.zip --id CONVERSATION_ID --out ../hbv1-private-chat
+```
+
+原文全体の保存および全成果物のリモート反映は INCOMPLETE。設計承認は HOLD。
