@@ -68,3 +68,11 @@ python tools/verify_repository.py --ref origin/main
 148/148 ARTIFACTS_PASS は既知の成果物の一致のみを示す。チャット原文・未取得の旧版の完全性や設計承認を意味しない。
 
 状態: ARTIFACT_IMPORT_INCOMPLETE / CHAT_HISTORY_PARTIAL / DESIGN_RELEASE_HOLD。
+
+## Rev.0.25 — バイナリ・HTML原本追加転送
+
+監査対象: `4653747a199ed782f6d057dd00ec35457bb12e25` / Git tree `a8cc6327084ae2d69c21696e1fdb3020a8e1f10f`（非切捨て）。固定台帳148件を照合し、45件一致、103件未反映、0件不一致。今回の追加: Rev.0.20 PDF、Rev.0.10 HTML、Rev.0.16・0.18報告書生成コード。PDFはBase64から原本blobを作成し、HTMLは抽出テキストを原本blobと照合して登録。大容量CSVの抽出は原本の精度・全行を保証できないため未登録。直接Git接続はDNS解決不可。チャット全文エクスポート未取得。
+
+[全148件の照合結果](history/ARCHIVE_AUDIT_REV25.csv)。このCSVは管理資料であり固定台帳148件には含めない。
+
+状態: ARTIFACT_IMPORT_INCOMPLETE / CHAT_HISTORY_PARTIAL / DESIGN_RELEASE_HOLD。
