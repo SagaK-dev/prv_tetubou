@@ -76,3 +76,11 @@ python tools/verify_repository.py --ref origin/main
 [全148件の照合結果](history/ARCHIVE_AUDIT_REV25.csv)。このCSVは管理資料であり固定台帳148件には含めない。
 
 状態: ARTIFACT_IMPORT_INCOMPLETE / CHAT_HISTORY_PARTIAL / DESIGN_RELEASE_HOLD。
+
+## Rev.0.26 — 報告書生成コードとビューア原本の追加登録
+
+2026-12-12 JST。監査対象コミット `5bbee3e160969e98f254667d843699bf6173f912`、Git tree `484613113b08bbb21ff06934d3032b3b60a38cd1`（非切捨て）。固定台帳148件のうち 49件一致、99件未反映、0件ハッシュ不一致。追加4件は `_hb10/viewer.js`、`_hb11/report.py`、`_hb12/make_report.py`、`_hb17/report.py`。すべて元のGit blob SHA-1と一致し、登録後のファイル取得でも確認。viewer.jsは原本一致済みHTMLからscript部分を抽出した。生成コードはZIP収録原本から転送し、再生成はしていない。
+
+[全148件の監査台帳 Rev.0.26](history/ARCHIVE_AUDIT_REV26.csv)。残存99件はPDF21、時系列CSV5、補助成果物73。直接Git通信は2026-12-12にもDNS解決失敗。既存のRev.0.23転送パッケージの外側・内側ZIPのCRC検査に合格。チャット原文は未取得、過去同名添付全版の完全性は未確立。管理用監査資料は固定148件に加算しない。
+
+状態: ARTIFACT_IMPORT_INCOMPLETE / CHAT_HISTORY_PARTIAL / DESIGN_RELEASE_HOLD。
